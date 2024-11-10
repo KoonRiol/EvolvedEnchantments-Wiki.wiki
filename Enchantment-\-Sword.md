@@ -2,6 +2,8 @@
 ## 強襲()
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 
+![video](https://github.com/user-attachments/assets/67bcb24b-29d6-4cf0-a362-7c6e1ca0f402)
+
 * ダッシュ時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅳ
 ## 両断()
@@ -9,3 +11,6 @@
 
 * クリティカル時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅲ
+
+
+
