@@ -11,4 +11,5 @@
 > このWikiは編集中です。
 
 ## 📕エンチャントリスト📕
+* [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
