@@ -1,13 +1,13 @@
 
 # 📚Evolved EnchantmentsのWikiへようこそ！📚
 ![evolvedenchantment](https://github.com/user-attachments/assets/0297e1c8-ff0c-4757-b077-67317e50fe7c)<br>
-ここでは、[かにみそ氏](https://www.youtube.com/@kanimisobritish)のEvolved Enchantmentsで追加されるエンチャントについてまとめています
-
 > [!CAUTION]
 > このデータパックは現在αテスト版です。<br>[コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1305015398395023451)というチャンネルから入手できます。
 
 > [!NOTE]
 > このWikiは編集中です。
+***
+ここでは、[かにみそ氏](https://www.youtube.com/@kanimisobritish)のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
 ## エンチャントの入手方法
 現在すべてのエンチャントがエンチャントテーブル、釣り、交易または戦利品チェストから手に入るようになっています。<br>
