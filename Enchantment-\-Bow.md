@@ -1,1 +1,19 @@
-書き込み中
+# 弓に付与可能なエンチャント
+
+名前が[青く]()なっているものはクリックすると動画が見れます。
+
+<!-- テンプレート
+## [テンプレート(Template)](https://drive.google.com/file/____)←リンクはなくてもいい
+![image](link)
+* 説明
+* レベル：Ⅰ-?
+-->
+編集中🖊
+
+
+
+<!-- これは一番下に固定しておいてほしいです -->
+*** 
+[Home↲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki)
+
+
