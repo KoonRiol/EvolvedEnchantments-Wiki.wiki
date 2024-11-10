@@ -9,5 +9,5 @@
 
 > [!NOTE]
 > このWikiは編集中です。
-## エンチャントリスト
+## 📕エンチャントリスト📕
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
