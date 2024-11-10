@@ -1,6 +1,6 @@
 
 # 📚Evolved Enchantments公式Wikiにようこそ！📚
-ここでは、かにみそ氏のEvolved Enchantmentsで追加されるエンチャントについてまとめています
+ここでは、[かにみそ氏](https://www.youtube.com/@kanimisobritish)のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
 > [!CAUTION]
 > このデータパックは現在αテスト版です。
