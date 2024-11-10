@@ -1,5 +1,5 @@
 
-# 📚Evolved Enchantments非公式Wikiにようこそ！📚
+# 📚Evolved Enchantments公式Wikiにようこそ！📚
 ここでは、かにみそ氏のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
 > [!CAUTION]
@@ -9,5 +9,6 @@
 
 > [!NOTE]
 > このWikiは編集中です。
+
 ## 📕エンチャントリスト📕
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
