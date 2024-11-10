@@ -7,7 +7,8 @@
 * ダッシュ時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅳ
 ## [両断()](https://drive.google.com/file/d/1ZYhZrPEimCFZlLoelU0elGr89W8Gu4l2/view?usp=drive_link)
-![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
+![image](https://github.com/user-attachments/assets/6de81dd4-1302-4388-a99b-5a7222f94a1a)
+
 
 * クリティカル時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅲ
