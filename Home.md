@@ -1,16 +1,20 @@
 
 # 📚Evolved EnchantmentsのWikiへようこそ！📚
+![evolvedenchantment](https://github.com/user-attachments/assets/0297e1c8-ff0c-4757-b077-67317e50fe7c)<br>
 ここでは、[かにみそ氏](https://www.youtube.com/@kanimisobritish)のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
 > [!CAUTION]
-> このデータパックは現在αテスト版です。<br>
-> [コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1305015398395023451)というチャンネルから入手できます。
+> このデータパックは現在αテスト版です。<br>[コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1305015398395023451)というチャンネルから入手できます。
 
 > [!NOTE]
 > このWikiは編集中です。
 
-## 入手方法
-編集中🖊
+## エンチャントの入手方法
+現在すべてのエンチャントがエンチャントテーブル、釣り、交易または戦利品チェストから手に入るようになっています。<br>
+![enchanting_table_side](https://github.com/user-attachments/assets/93d3d3f3-064f-42a5-bb84-6777d8ad6018)=OK
+![fishing_rod](https://github.com/user-attachments/assets/47d9ffdf-134d-4e5f-b33a-ca323cac83cd)=OK
+![emerald](https://github.com/user-attachments/assets/4bf2f037-6f50-48d4-bb00-c0eb4e2ea028)=OK
+![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK
 
 ## 📕エンチャントリスト📕
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
