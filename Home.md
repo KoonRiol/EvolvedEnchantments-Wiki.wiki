@@ -1,8 +1,11 @@
 
 # 📚Evolved Enchantments非公式Wikiにようこそ！📚
-ここでは、かにみそ氏のEvolved Enchantmentsで追加されるエンチャントまとめています！
-(本人から許可を得ています)
+ここでは、かにみそ氏のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
-<span color="#FF0000">[重要！]このデータパックは現在αテスト版です</span>
+> [!CAUTION]
+> このデータパックは現在αテスト版です。
+> 
+> [コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1305015398395023451)というチャンネルから入手できます。
 
-
+> [!NOTE]
+> このWikiは編集中です。
