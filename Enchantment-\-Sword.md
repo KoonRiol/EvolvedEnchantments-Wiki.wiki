@@ -1,4 +1,5 @@
 # 🗡️剣に付与可能なエンチャント
+名前が[青く](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword/_edit#%EF%B8%8F%E5%89%A3%E3%81%AB%E4%BB%98%E4%B8%8E%E5%8F%AF%E8%83%BD%E3%81%AA%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%83%88)なっているものはクリックすると動画が見れます。
 ## [強襲()](https://drive.google.com/file/d/1smhLbWuLwKpI1bcEs8hDVAsl9PJO3JtQ/view?usp=drive_link)
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 
