@@ -19,3 +19,6 @@
 ## 📕エンチャントリスト📕
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
+
+<!-- ここは一番下に固定したいです！ -->
+<br><br><br>Wiki編集者:[一覧](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/z%E2%80%90author)
