@@ -2,7 +2,7 @@
 ## 強襲()
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 
-![video](https://github.com/user-attachments/assets/67bcb24b-29d6-4cf0-a362-7c6e1ca0f402)
+![image](https://drive.google.com/file/d/18v3uTx7fB-xsqg1HMKuqDvfmIBOfL6Rv/view?usp=sharing)
 
 * ダッシュ時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅳ
