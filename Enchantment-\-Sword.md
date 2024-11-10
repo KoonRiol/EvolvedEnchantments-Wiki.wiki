@@ -24,6 +24,7 @@
 
 
 <!-- これは一番下に固定しておいてほしいです -->
+<br><br>
 *** 
 [Homeに戻る↲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki)
 
