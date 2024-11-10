@@ -20,5 +20,8 @@
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
 
+## データパック開発日記
+[→こちら←](https://kanimisobritish.hatenablog.com/entry/2024/10/31/221639)
+
 <!-- ここは一番下に固定したいです！ -->
 <br><br><br>Wiki編集者:[一覧](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/z%E2%80%90author)
