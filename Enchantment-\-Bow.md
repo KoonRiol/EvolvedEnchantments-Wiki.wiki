@@ -14,6 +14,6 @@
 
 <!-- これは一番下に固定しておいてほしいです -->
 *** 
-[Home↲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki)
+[Homeに戻る↲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki)
 
 
