@@ -1,5 +1,5 @@
 
-# 📚Evolved Enchantments公式Wikiにようこそ！📚
+# 📚Evolved EnchantmentsのWikiへようこそ！📚
 ここでは、[かにみそ氏](https://www.youtube.com/@kanimisobritish)のEvolved Enchantmentsで追加されるエンチャントについてまとめています
 
 > [!CAUTION]
