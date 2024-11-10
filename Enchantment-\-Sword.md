@@ -3,6 +3,14 @@
 名前が[青く]()なっているものはクリックすると動画が見れます。
 
 
+<!-- テンプレート
+## [テンプレート(Template)](https://drive.google.com/file/____)←リンクはなくてもいい
+![image](link)
+* 説明
+* レベル：Ⅰ-?
+-->
+
+
 ## [強襲()](https://drive.google.com/file/d/1smhLbWuLwKpI1bcEs8hDVAsl9PJO3JtQ/view?usp=drive_link)
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 * ダッシュ時の攻撃力が上昇します
