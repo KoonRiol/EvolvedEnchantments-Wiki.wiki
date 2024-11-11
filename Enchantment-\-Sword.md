@@ -2,12 +2,14 @@
 
 名前が[青く]()なっているものはクリックすると動画が見れます。<br><br>
 > エンチャント一覧<br>
-> [強襲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#強襲)<br>
-> [両断](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#両断)<br>
-> [連撃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#連撃)<br>
-> [居合](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#居合)<br>
-> [長剣](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#長剣)<br>
-> [コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
+> [[コモン]強襲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#強襲)<br>
+> [[コモン]両断](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#両断)<br>
+> [[コモン]連撃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#連撃)<br>
+> [[コモン]居合](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#居合)<br>
+> [[コモン]長剣](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#長剣)<br>
+> [[アンコモン]コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
+> [[アンコモン]血の刃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#血の刃)<br>
+> [[アンコモン]底力](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#底力)<br>
 
 ***
 
