@@ -1,7 +1,15 @@
 # 剣に付与可能なエンチャント
 
-名前が[青く]()なっているものはクリックすると動画が見れます。
+名前が[青く]()なっているものはクリックすると動画が見れます。<br><br>
+> エンチャント一覧<br>
+> [強襲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#強襲)<br>
+> [両断](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#両断)<br>
+> [連撃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#連撃)<br>
+> [居合](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#居合)<br>
+> [長剣](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#長剣)<br>
+> [コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
 
+***
 
 <!-- テンプレート
 ## [テンプレート(Template)](https://drive.google.com/file/____)←リンクはなくてもいい
@@ -32,11 +40,6 @@
 
 ## 居合
 * スニーク時の攻撃力が上昇します。
-* レベル：Ⅰ-Ⅳ
-* レア度：common
-
-## 長剣
-* 攻撃可能距離が伸び、攻撃速度が減少します。
 * レベル：Ⅰ-Ⅳ
 * レア度：common
 
