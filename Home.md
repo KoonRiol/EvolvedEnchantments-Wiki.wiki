@@ -14,7 +14,8 @@
 ![enchanting_table_side](https://github.com/user-attachments/assets/93d3d3f3-064f-42a5-bb84-6777d8ad6018)=OK
 ![fishing_rod](https://github.com/user-attachments/assets/47d9ffdf-134d-4e5f-b33a-ca323cac83cd)=OK
 ![emerald](https://github.com/user-attachments/assets/4bf2f037-6f50-48d4-bb00-c0eb4e2ea028)=OK
-![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK
+![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK<br>
+今後、クエスト要素なども追加されるそうです。楽しみですね！
 
 ## 📕エンチャントリスト📕
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
