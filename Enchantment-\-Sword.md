@@ -1,6 +1,8 @@
 # 剣に付与可能なエンチャント
 
-名前が[青く]()なっているものはクリックすると動画が見れます。<br><br>
+名前が[青く]()なっているものはクリックすると動画が見れます。
+<img width="918" alt="image" src="https://github.com/user-attachments/assets/8a4aebab-4a87-4fd4-8e9d-4cd81b990602">
+<br><br>
 > エンチャント一覧<br>
 > [[コモン]強襲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#強襲)<br>
 > [[コモン]両断](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#両断)<br>
