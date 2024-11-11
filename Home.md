@@ -17,9 +17,12 @@
 ![emerald](https://github.com/user-attachments/assets/4bf2f037-6f50-48d4-bb00-c0eb4e2ea028)=OK
 ![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK
 
-## 📕エンチャントリスト📕
+## 📕追加エンチャントリスト📕
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
+
+## 📕既存のエンチャントも一部変更されています📕
+* 編集中🖊️
 
 ## データパック開発日記
 [→こちら←](https://kanimisobritish.hatenablog.com/entry/2024/10/31/221639)
