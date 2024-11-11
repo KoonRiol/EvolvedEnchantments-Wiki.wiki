@@ -13,36 +13,52 @@
 -->
 
 
-## [強襲()](https://drive.google.com/file/d/1smhLbWuLwKpI1bcEs8hDVAsl9PJO3JtQ/view?usp=drive_link)
+## [強襲](https://drive.google.com/file/d/1smhLbWuLwKpI1bcEs8hDVAsl9PJO3JtQ/view?usp=drive_link)
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 * ダッシュ時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅳ
-* レア度：
+* レア度：common
 
-## [両断()](https://drive.google.com/file/d/1ZYhZrPEimCFZlLoelU0elGr89W8Gu4l2/view?usp=drive_link)
+## [両断](https://drive.google.com/file/d/1ZYhZrPEimCFZlLoelU0elGr89W8Gu4l2/view?usp=drive_link)
 ![image](https://github.com/user-attachments/assets/6de81dd4-1302-4388-a99b-5a7222f94a1a)
 * クリティカル時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅲ
+* レア度：common
 
 ## 連撃
 * 攻撃速度が上昇し、代わりに攻撃力が減少します。
 * レベル：Ⅰ-Ⅳ
+* レア度：common
 
 ## 居合
 * スニーク時の攻撃力が上昇します。
 * レベル：Ⅰ-Ⅳ
+* レア度：common
 
 ## 長剣
 * 攻撃可能距離が伸び、攻撃速度が減少します。
 * レベル：Ⅰ-Ⅳ
+* レア度：common
 
 ## 長剣
 * 攻撃可能距離が伸び、攻撃速度が減少します。
 * レベル：Ⅰ-Ⅳ
+* レア度：common
 
 ## コンボ
 * 連続で攻撃すると何かあるかも..?
 * レベル：Ⅰ-Ⅱ
+* レア度：uncommon
+
+## 血の刃
+* スニーク長押しで体力吸って火力上げる
+* レベル：単一
+* レア度：uncommon
+
+## 底力
+* 体力減ると火力上昇
+* レベル：Ⅰ-Ⅱ
+* レア度：uncommon
 
 <!-- これは一番下に固定しておいてほしいです -->
 <br><br>
