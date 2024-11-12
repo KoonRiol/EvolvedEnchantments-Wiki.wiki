@@ -12,6 +12,7 @@
 > [[アンコモン]コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
 > [[アンコモン]血の刃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#血の刃)<br>
 > [[アンコモン]底力](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#底力)<br>
+> [[レア]打ち上げ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#打ち上げ)<br>
 > [[エピック]英雄](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#英雄)<br>
 
 ***
@@ -30,53 +31,58 @@
 ![image](https://github.com/user-attachments/assets/c426574d-6d13-4653-828a-d202a25ef763)
 * ダッシュ時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅳ
-* レア度：common
+* レア度：COMMON
 
 ## [両断](https://drive.google.com/file/d/1ZYhZrPEimCFZlLoelU0elGr89W8Gu4l2/view?usp=drive_link)
 ![image](https://github.com/user-attachments/assets/6de81dd4-1302-4388-a99b-5a7222f94a1a)
 * クリティカル時の攻撃力が上昇します
 * レベル：Ⅰ-Ⅲ
-* レア度：common
+* レア度：COMMON
 
 ## 連撃
 * 攻撃速度が上昇し、代わりに攻撃力が減少します。
 * レベル：Ⅰ-Ⅳ
-* レア度：common
+* レア度：COMMON
 
 ## 居合
 * スニーク時の攻撃力が上昇します。
 * レベル：Ⅰ-Ⅳ
-* レア度：common
+* レア度：COMMON
 
 ## 長剣
 * 攻撃可能距離が伸び、攻撃速度が減少します。
 * レベル：Ⅰ-Ⅳ
-* レア度：common
+* レア度：COMMON
 
 ## コンボ
 * このエンチャントが付いた剣を使い3連続で攻撃すると範囲攻撃をする　レベル2で4、5連続攻撃の効果も追加される
 * レベル：Ⅰ-Ⅱ
-* レア度：uncommon
+* レア度：UNCOMMON
 
 ## 慣性
 * 移動している速度に応じて火力が向上する　メイスの全方位バージョンに近い
 * レベル：Ⅰ
-* レア度：uncommon
+* レア度：UNCOMMON
 
 ## 血の刃
 * スニーク長押しで体力吸って火力上げる
 * レベル：単一
-* レア度：uncommon
+* レア度：UNCOMMON
 
 ## 底力
 * 体力減ると火力上昇
 * レベル：Ⅰ-Ⅱ
-* レア度：uncommon
+* レア度：UNCOMMON
+
+## 打ち上げ
+* モブを上方向にノックバックさせる。
+* レベル：単一
+* レア度：RARE
 
 ## 英雄
 * ???
 * レベル：Ⅰ-?
-* レア度：epic
+* レア度：EPIC
 
 <!-- これは一番下に固定しておいてほしいです -->
 <br><br>
