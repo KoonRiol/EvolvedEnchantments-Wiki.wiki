@@ -20,6 +20,7 @@
 ## 📕追加エンチャントリスト📕
 * [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
 * [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
+* [Trident](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Trident)
 
 ## 📕既存のエンチャントも一部変更されています📕
 * 編集中🖊️
