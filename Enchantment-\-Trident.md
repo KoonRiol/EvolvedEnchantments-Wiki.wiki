@@ -21,3 +21,8 @@
 * リーチが上昇します
 * レベル：Ⅰ-Ⅲ
 * レア度：common
+
+<!-- これは一番下に固定しておいてほしいです -->
+<br><br>
+*** 
+[Homeに戻る↲](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki)
