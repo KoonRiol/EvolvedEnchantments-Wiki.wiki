@@ -1,7 +1,8 @@
 # バニラエンチャントの調整、変更
 
 > [!NOTE]
-> この変更はまだ実装されていない可能性があります。<br>
+> このページの内容はまだ実装されていない可能性があります。
+
 名前が[青く]()なっているものはクリックすると動画が見れます。
 <img width="918" alt="image" src="https://github.com/user-attachments/assets/8a4aebab-4a87-4fd4-8e9d-4cd81b990602">
 <br><br>
