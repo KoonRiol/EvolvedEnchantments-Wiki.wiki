@@ -10,6 +10,7 @@
 > [[コモン]居合](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#居合)<br>
 > [[コモン]長剣](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#長剣)<br>
 > [[アンコモン]コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
+> [[アンコモン]慣性](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#慣性)<br>
 > [[アンコモン]血の刃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#血の刃)<br>
 > [[アンコモン]底力](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#底力)<br>
 > [[レア]打ち上げ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#打ち上げ)<br>
