@@ -12,7 +12,7 @@
 > [[アンコモン]コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
 > [[アンコモン]血の刃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#血の刃)<br>
 > [[アンコモン]底力](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#底力)<br>
-> [[アンコモン]英雄](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#英雄)<br>
+> [[エピック]英雄](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#英雄)<br>
 
 ***
 
