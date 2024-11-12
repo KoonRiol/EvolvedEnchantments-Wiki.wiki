@@ -23,7 +23,7 @@
 * [Trident](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Trident)
 
 ## 📕既存のエンチャントも一部変更されています📕
-* 編集中🖊️
+* [Enchantment \ Vanilla](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Vanilla)
 
 ## データパック開発日記
 [→こちら←](https://kanimisobritish.hatenablog.com/entry/2024/10/31/221639)
