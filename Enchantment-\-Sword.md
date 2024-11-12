@@ -12,6 +12,7 @@
 > [[アンコモン]コンボ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#コンボ)<br>
 > [[アンコモン]血の刃](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#血の刃)<br>
 > [[アンコモン]底力](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#底力)<br>
+> [[アンコモン]英雄](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Sword#英雄)<br>
 
 ***
 
@@ -71,6 +72,11 @@
 * 体力減ると火力上昇
 * レベル：Ⅰ-Ⅱ
 * レア度：uncommon
+
+## 英雄
+* ???
+* レベル：Ⅰ-?
+* レア度：epic
 
 <!-- これは一番下に固定しておいてほしいです -->
 <br><br>
