@@ -25,6 +25,9 @@
 ## 📕既存のエンチャントも一部変更されています📕
 * [Enchantment \ Vanilla](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Vanilla)
 
+## 📕変更ログ📕
+* [変更ログ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/%E5%A4%89%E6%9B%B4%E3%83%AD%E3%82%B0)
+
 ## データパック開発日記
 [→こちら←](https://kanimisobritish.hatenablog.com/entry/2024/10/31/221639)
 
