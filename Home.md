@@ -2,7 +2,7 @@
 # 📚Evolved EnchantmentsのWikiへようこそ！📚
 ![evolvedenchantment](https://github.com/user-attachments/assets/0297e1c8-ff0c-4757-b077-67317e50fe7c)<br>
 > [!CAUTION]
-> このデータパックは現在αテスト版です。<br>[コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1305015398395023451)というチャンネルから入手できます。
+> このデータパックは現在αテスト版です。<br>[コマ研(DiscordServer)](https://komaken.net/)の[#javaの研究報告](https://discord.com/channels/735130420630388807/965076661383094332/1306198418409918487)というチャンネルから入手できます。
 
 > [!NOTE]
 > このWikiは編集中です。
