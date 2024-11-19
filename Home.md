@@ -18,9 +18,7 @@
 ![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK
 
 ## 📕追加エンチャントリスト📕
-* [Bow](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Bow)
-* [Sword](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Sword)
-* [Trident](https://github.com/KoonRiol/EvolvedEnchantments-Wiki-informal/wiki/Enchantment-%5C-Trident)
+* [Weapon(近接武器)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Weapon-%5C-近接武器)
 
 ## 📕既存のエンチャントも一部変更されています📕
 * [Enchantment \ Vanilla](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Vanilla)
