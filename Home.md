@@ -18,6 +18,7 @@
 ![chest_minecart](https://github.com/user-attachments/assets/c945d87a-6982-4769-8d53-6f6996c7ee35)=OK
 
 ## 📕追加エンチャントリスト📕
+* [Armors&Elytra \ 防具、エリトラ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Armors&Elytra-%5C- 防具、エリトラ)
 * [Weapon \ 近接武器](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Weapon-%5C-近接武器)
 * [Bows \ 弓、クロスボウ](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Bows-%5C-弓、クロスボウ)
 * [Tools \ 道具](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Tools-%5C-道具)
