@@ -19,6 +19,10 @@
 
 ## 📕追加エンチャントリスト📕
 * [Weapon(近接武器)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Weapon-%5C-近接武器)
+* [Bows(近接武器)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Bows-%5C-弓、クロスボウ)
+* [Tools \ 道具](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Tools-%5C-道具)
+* [Shield&Others \ 盾、その他のアイテム](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Shield&Others-%5C-盾、その他のアイテム)
+* [Generic \ 全アイテム対応](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Generic-%5C-全アイテム対応)
 * [呪い(呪い)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Curse-%5C-呪い)
 
 ## 📕既存のエンチャントも一部変更されています📕
