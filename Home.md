@@ -19,6 +19,7 @@
 
 ## 📕追加エンチャントリスト📕
 * [Weapon(近接武器)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Weapon-%5C-近接武器)
+* [呪い(呪い)](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Curse-%5C-呪い)
 
 ## 📕既存のエンチャントも一部変更されています📕
 * [Enchantment \ Vanilla](https://github.com/KoonRiol/EvolvedEnchantments-Wiki/wiki/Enchantment-%5C-Vanilla)
